@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesedi TV | WIL Project</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#FFF8FB;
+color:#333;
+}
+
+header{
+background:#D9EEFF;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#444;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+color:#444;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#F48FB1;
+}
+
+.hero{
+
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+
+background:linear-gradient(135deg,#D9EEFF,#FFF8FB,#FADADD);
+
+}
+
+.hero h1{
+
+font-size:60px;
+margin-bottom:20px;
+color:#444;
+
+}
+
+.hero p{
+
+font-size:20px;
+width:70%;
+line-height:1.8;
+color:#555;
+
+}
+
+.btn{
+
+margin-top:35px;
+padding:15px 40px;
+background:#F8C8DC;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#ef9fbe;
+
+}
+
+section{
+
+padding:80px;
+
+}
+
+.title{
+
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#444;
+
+}
+
+.cards{
+
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+
+}
+
+.card{
+
+background:white;
+width:300px;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+color:#444;
+
+}
+
+.card p{
+
+line-height:1.8;
+
+}
+
+.about{
+
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+
+}
+
+.about-box{
+
+background:white;
+width:400px;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.about-box h3{
+
+margin-bottom:20px;
+color:#444;
+
+}
+
+.about-box p{
+
+line-height:1.8;
+
+}
+
+table{
+
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+th{
+
+background:#D9EEFF;
+padding:15px;
+
+}
+
+td{
+
+padding:15px;
+text-align:center;
+border-bottom:1px solid #eee;
+
+}
+
+footer{
+
+background:#D9EEFF;
+padding:25px;
+text-align:center;
+margin-top:60px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">📺 Lesedi TV</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#users">Users</a>
+
+<a href="#viewership">Viewership</a>
+
+<a href="#reports">Reports</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h1>Welcome to Lesedi TV</h1>
+
+<p>
+
+Lesedi TV is a television broadcasting company that provides quality
+entertainment to viewers across South Africa. This website was created
+for a Work Integrated Learning (WIL) project and demonstrates a simple
+television management system using HTML and CSS.
+
+</p>
+
+<a href="#about" class="btn">Learn More</a>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Lesedi TV</h2>
+
+<div class="about">
+
+<div class="about-box">
+
+<h3>Our Mission</h3>
+
+<p>
+
+Our mission is to entertain, educate and inspire audiences by delivering
+high-quality television content while using audience information to improve
+viewer experiences.
+
+</p>
+
+</div>
+
+<div class="about-box">
+
+<h3>Our Vision</h3>
+
+<p>
+
+To become one of South Africa's most trusted television broadcasters,
+offering engaging programmes and outstanding viewer satisfaction.
+
+</p>
+
+</div>
+
+<div class="about-box">
+
+<h3>Our Services</h3>
+
+<p>
+
+• Television Broadcasting<br><br>
+
+• Entertainment Shows<br><br>
+
+• News Coverage<br><br>
+
+• Sports Broadcasting<br><br>
+
+• Audience Analytics
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<section id="users">
+
+<h2 class="title">User Profiles</h2>
+
+<table>
+
+<tr>
+<th>User ID</th>
+<th>Name</th>
+<th>Gender</th>
+<th>Province</th>
+<th>Age</th>
+</tr>
+
+<tr>
+<td>1001</td>
+<td>Sarah Mokoena</td>
+<td>Female</td>
+<td>Gauteng</td>
+<td>24</td>
+</tr>
+
+<tr>
+<td>1002</td>
+<td>Thabo Nkosi</td>
+<td>Male</td>
+<td>KwaZulu-Natal</td>
+<td>31</td>
+</tr>
+
+<tr>
+<td>1003</td>
+<td>Lerato Dlamini</td>
+<td>Female</td>
+<td>Mpumalanga</td>
+<td>28</td>
+</tr>
+
+<tr>
+<td>1004</td>
+<td>Brian Khumalo</td>
+<td>Male</td>
+<td>Limpopo</td>
+<td>36</td>
+</tr>
+
+<tr>
+<td>1005</td>
+<td>Ayanda Ndlovu</td>
+<td>Female</td>
+<td>Eastern Cape</td>
+<td>22</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="viewership">
+
+<h2 class="title">Viewership</h2>
+
+<table>
+
+<tr>
+<th>User ID</th>
+<th>Programme</th>
+<th>Channel</th>
+<th>Duration</th>
+<th>Date</th>
+</tr>
+
+<tr>
+<td>1001</td>
+<td>Morning News</td>
+<td>Lesedi TV</td>
+<td>45 Minutes</td>
+<td>08/08/2026</td>
+</tr>
+
+<tr>
+<td>1002</td>
+<td>Football Live</td>
+<td>Lesedi TV Sports</td>
+<td>2 Hours</td>
+<td>09/08/2026</td>
+</tr>
+
+<tr>
+<td>1003</td>
+<td>Movie Night</td>
+<td>Lesedi TV Movies</td>
+<td>1 Hour 45 Minutes</td>
+<td>09/08/2026</td>
+</tr>
+
+<tr>
+<td>1004</td>
+<td>Evening News</td>
+<td>Lesedi TV</td>
+<td>30 Minutes</td>
+<td>10/08/2026</td>
+</tr>
+
+<tr>
+<td>1005</td>
+<td>Music Hour</td>
+<td>Lesedi Music</td>
+<td>1 Hour</td>
+<td>10/08/2026</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="reports">
+
+<h2 class="title">Reports</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Registered Users</h3>
+<p style="font-size:35px;font-weight:bold;color:#F48FB1;">1,250</p>
+</div>
+
+<div class="card">
+<h3>Total Viewing Hours</h3>
+<p style="font-size:35px;font-weight:bold;color:#F48FB1;">8,450</p>
+</div>
+
+<div class="card">
+<h3>Most Watched Channel</h3>
+<p style="font-size:30px;font-weight:bold;color:#F48FB1;">Lesedi TV Sports</p>
+</div>
+
+<div class="card">
+<h3>Average Viewing Time</h3>
+<p style="font-size:35px;font-weight:bold;color:#F48FB1;">2 Hours</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="about">
+
+<div class="about-box">
+
+<h3>Head Office</h3>
+
+<p>
+
+📍 Johannesburg, South Africa
+
+<br><br>
+
+📞 +27 11 123 4567
+
+<br><br>
+
+📧 info@leseditv.co.za
+
+</p>
+
+</div>
+
+<div class="about-box">
+
+<h3>Business Hours</h3>
+
+<p>
+
+Monday - Friday
+
+<br><br>
+
+08:00 - 17:00
+
+<br><br>
+
+Saturday
+
+09:00 - 13:00
+
+</p>
+
+</div>
+
+<div class="about-box">
+
+<h3>Follow Us</h3>
+
+<p>
+
+Facebook
+
+<br><br>
+
+Instagram
+
+<br><br>
+
+X (Twitter)
+
+<br><br>
+
+LinkedIn
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p><strong>© 2026 Lesedi TV | Work Integrated Learning Project</strong></p>
+
+<p>Designed using HTML & CSS</p>
+
+</footer>
+
+</body>
+
+</html>
